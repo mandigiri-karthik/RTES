@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/main.dir/link.d CMakeFiles/main.dir/apps/main.cpp.o -o main  libemgsensors.a /usr/lib/aarch64-linux-gnu/libi2c.so -lpthread

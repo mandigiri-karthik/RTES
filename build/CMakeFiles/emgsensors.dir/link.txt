@@ -1,0 +1,2 @@
+/usr/bin/ar qc libemgsensors.a CMakeFiles/emgsensors.dir/src/sensors/EMGSensors.cpp.o
+/usr/bin/ranlib libemgsensors.a

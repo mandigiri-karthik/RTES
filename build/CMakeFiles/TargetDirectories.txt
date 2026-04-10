@@ -1,0 +1,4 @@
+/home/team21-pi/RTES/build/CMakeFiles/emgsensors.dir
+/home/team21-pi/RTES/build/CMakeFiles/main.dir
+/home/team21-pi/RTES/build/CMakeFiles/edit_cache.dir
+/home/team21-pi/RTES/build/CMakeFiles/rebuild_cache.dir
